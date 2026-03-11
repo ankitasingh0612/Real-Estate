@@ -1,0 +1,124 @@
+/* .facilities-container {
+  display:grid;
+ 
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap:70px;
+  
+  padding:190px;
+  background-color: #f9f9f9;
+ 
+}
+
+.facility-card {
+  background: #fff;
+  width: 230px;
+  border-radius: 12px;
+  height:150px;
+  padding-top: 30px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+
+  
+}
+
+.facility-card:hover {
+  transform: translateY(-5px);
+}
+
+.facility-icon {
+  font-size: 30px;
+  color: #f37055;
+  margin-bottom: 10px;
+}
+
+.facility-title {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.facility-arrow {
+  color: gray;
+  font-size: 16px;
+} */
+
+
+
+
+
+
+
+
+
+.slider{
+  height:450px;
+}
+
+.sliderdiv{
+  padding-top: 100px;
+  padding-left: 60px;
+  color:white;
+}
+.sliderp{
+  border-left:2px solid black;
+  padding-left: 10px;
+}
+.sliderimg{
+  height:450px;
+}
+.divCounter{
+  min-height: 200px;
+}
+.countericon{
+  padding-top: 30px;
+  font-size:30px ;
+  text-align: center;
+  color:orangered;
+
+}
+.text-mycolor1{
+  color: #9c2789;
+}
+.services{
+  min-height:250px;
+}
+.property{
+  min-height: 200px;
+}
+.featuredp{
+  color:grey;
+}
+.featureddiv{
+  border-right: 1px solid grey;
+}
+.featuredimg{
+  height:220px;
+}
+.cardic{
+  height:80px;
+  width: 80px;
+  text-align: center;
+  font-size: 35px;
+  line-height: 60px;
+  margin:0px auto;
+  border-radius: 50%;
+  background: #ffccbc;
+  padding:5px;
+}
+.boxbtn{
+  position: relative;
+}
+.cardbtn{
+  height: 50px;
+  width:50px; 
+  border-radius:50%;
+  background: white;
+  position: absolute;
+  bottom:-30px;
+  border:1px solid grey;
+  font-size: 22px;
+  line-height: 40px;
+  text-align: center;
+  left:120px
+}
